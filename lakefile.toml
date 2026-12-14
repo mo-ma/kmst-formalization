@@ -1,0 +1,18 @@
+name = "kmst-formalization"
+version = "0.1.0"
+defaultTargets = ["Proof"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Proof"
+
+[[lean_lib]]
+name = "KMST"
+
+[[lean_lib]]
+name = "KMSTRAM"
+
+[[lean_lib]]
+name = "WordRAM"
